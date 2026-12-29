@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="assets/ultron-banner.png" alt="Open Ultron: the glowing red neural orb next to the word ULTRON" width="820">
+# NEXORA AI
 
-# Talk to your PC or your phone. It answers. Then it does the work.
+### A local-first AI workforce coordinated by NEXUS.
 
-### One free, open-source assistant for Windows and Android. Ask it anything out loud, or switch on **Pilot** and it uses the mouse or the touchscreen for you.
+**This repository is being adapted from OpenUltron into NEXORA AI.** The existing desktop, local AI, voice, browser, Android, and agent-management foundations are being reused rather than rebuilt. The target design is NEXUS coordinating 22 specialist agents. This adaptation is in progress; the roster and branding are prepared, while runtime coordination and final builds still require implementation and testing.
+
+[Adaptation plan](NEXORA_AI_PLAN.md) · [22-agent roster](configs/nexora/agents.json) · [Phone access](docs/nexora/PHONE_ACCESS.md) · [Integration policy](docs/nexora/INTEGRATION_POLICY.md) · [Implementation status](docs/nexora/IMPLEMENTATION_STATUS.md)
+
+### Existing PC and Android capabilities are being retained while the NEXORA AI experience is completed.
 
 > 🎉 **New: Ultron is on your phone.** Ultron for Android 1.0.11 is out as a test version. **[Download the APK and see what's new](https://github.com/codeWithNitish01/OpenUltron/releases/tag/android-v1.0.11-test)**
 
