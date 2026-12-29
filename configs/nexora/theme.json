@@ -1,0 +1,45 @@
+{
+  "product": "NEXORA AI",
+  "appearance": {
+    "default": "dark",
+    "options": ["dark", "light", "system"],
+    "persistPreference": true,
+    "initializeBeforeRender": true
+  },
+  "themes": {
+    "dark": {
+      "background": "#0B0812",
+      "surface": "#15101F",
+      "surfaceElevated": "#20172D",
+      "text": "#F5F1FA",
+      "textMuted": "#B7AFC3",
+      "accent": "#A78BFA",
+      "accentStrong": "#8B5CF6",
+      "border": "#342941"
+    },
+    "light": {
+      "background": "#F7F6FA",
+      "surface": "#FFFFFF",
+      "surfaceElevated": "#F0EDF5",
+      "text": "#211B2B",
+      "textMuted": "#625A6D",
+      "accent": "#6D45C5",
+      "accentStrong": "#5933A8",
+      "border": "#DDD7E6"
+    }
+  },
+  "status": {
+    "success": "semantic-success",
+    "warning": "semantic-warning",
+    "danger": "semantic-danger",
+    "info": "semantic-info",
+    "neutral": "semantic-neutral"
+  },
+  "requirements": {
+    "wcagAA": true,
+    "keyboardFocus": true,
+    "reducedMotion": true,
+    "colorNotOnlyStatus": true,
+    "responsive": true
+  }
+}
