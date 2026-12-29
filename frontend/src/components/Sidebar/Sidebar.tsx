@@ -100,8 +100,9 @@ export function Sidebar() {
         <div className="flex flex-col h-full w-[260px]">
           {/* Header */}
           <div className="flex items-center justify-between px-3 pt-3 pb-2">
-            <button
-              onClick={toggleSidebar}
+            <div className="flex items-center gap-2 min-w-0">
+              <button
+                onClick={toggleSidebar}
               aria-label="Close sidebar"
               title="Close sidebar"
               className="p-2 rounded-lg transition-colors cursor-pointer"
@@ -109,8 +110,12 @@ export function Sidebar() {
               onMouseEnter={(e) => (e.currentTarget.style.background = 'var(--color-bg-tertiary)')}
               onMouseLeave={(e) => (e.currentTarget.style.background = 'transparent')}
             >
-              <PanelLeftClose size={18} />
-            </button>
+                <PanelLeftClose size={18} />
+              </button>
+              <span className="text-xs font-semibold tracking-[0.16em] truncate" style={{ color: 'var(--color-text)' }}>
+                NEXORA AI
+              </span>
+            </div>
             <div className="flex items-center gap-1">
               <button
                 onClick={() => updateSettings({ theme: nextTheme })}
