@@ -2,7 +2,7 @@ name: Frontend CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'nexora-ai/**']
     paths:
       - 'frontend/**'
       - '.github/workflows/frontend.yml'
