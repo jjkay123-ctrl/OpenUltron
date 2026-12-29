@@ -1,8 +1,8 @@
-# Open Ultron for Android
+# NEXORA AI for Android
 
 **New here? Start with the [Android setup guide](../docs/getting-started/android.md).**
 
-The Ultron HUD on your phone. It runs in two modes and switches by itself:
+The NEXORA AI mobile companion runs in two modes and switches by itself:
 
 - **Linked to your PC**: when the PC answers over Tailscale, the phone uses the PC's
   brain and tools, its Ultron voice, and the same chat history as the PC.
