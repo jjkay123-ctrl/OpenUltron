@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'nexora-ai/**']
   pull_request:
     branches: [main]
 
