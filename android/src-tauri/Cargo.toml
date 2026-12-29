@@ -1,7 +1,7 @@
 [package]
 name = "ultron-phone"
 version = "1.0.1"
-description = "Open Ultron for Android: the Ultron HUD, standalone or linked to the desktop app"
+description = "NEXORA AI for Android: mobile AI assistant linked to the NEXORA desktop workforce"
 edition = "2021"
 license = "Apache-2.0"
 
